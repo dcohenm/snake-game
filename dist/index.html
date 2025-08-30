@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐍 Snake Game - Por David Cohen</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1>🐍 SNAKE GAME</h1>
+            <div class="score-container">
+                <div class="score">
+                    <span class="label">Puntuación:</span>
+                    <span id="currentScore">0</span>
+                </div>
+                <div class="high-score">
+                    <span class="label">Récord:</span>
+                    <span id="highScore">0</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="game-area">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            
+            <div class="game-overlay" id="gameOverlay">
+                <div class="overlay-content">
+                    <h2 id="overlayTitle">¡Presiona ESPACIO para comenzar!</h2>
+                    <p id="overlayText">Usa las flechas o WASD para moverte</p>
+                    <button id="startButton" class="game-button">COMENZAR JUEGO</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls-info">
+            <div class="control-group">
+                <h3>🎮 Controles PC</h3>
+                <div class="keys">
+                    <span class="key">↑ ↓ ← →</span>
+                    <span class="or">o</span>
+                    <span class="key">W A S D</span>
+                </div>
+            </div>
+            <div class="control-group">
+                <h3>📱 Controles Móvil</h3>
+                <p>Desliza en cualquier dirección</p>
+            </div>
+            <div class="control-group">
+                <h3>⚡ Acciones</h3>
+                <p><kbd>ESPACIO</kbd> = Pausar/Continuar</p>
+            </div>
+        </div>
+
+        <!-- Botones móviles -->
+        <div class="mobile-controls" id="mobileControls">
+            <button class="mobile-btn" id="upBtn">↑</button>
+            <div class="mobile-row">
+                <button class="mobile-btn" id="leftBtn">←</button>
+                <button class="mobile-btn pause-btn" id="pauseBtn">⏸️</button>
+                <button class="mobile-btn" id="rightBtn">→</button>
+            </div>
+            <button class="mobile-btn" id="downBtn">↓</button>
+        </div>
+    </div>
+
+    <script type="module" src="game.js"></script>
+</body>
+</html>
